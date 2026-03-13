@@ -352,7 +352,7 @@ input {
   }
 
   .category-card {
-    flex: 280px;
+    flex: 1 1 280px;
   }
 
   .product-wrapper {
@@ -438,34 +438,25 @@ input {
 
   .categories-wrapper {
     flex-direction: column;
+    gap: 18px;
   }
 
   .category-card {
+    flex: 0 0 auto;
     width: 100%;
-    height: auto;
-    flex-direction: column;
-    justify-content: center;
+    height: 110px;
+    justify-content: space-between;
     align-items: center;
-    text-align: center;
-    gap: 14px;
-    padding: 22px 18px;
+    text-align: left;
+    padding: 0 24px 0 28px;
   }
 
   .category-card span {
-    font-size: 26px;
+    font-size: 24px;
+    line-height: 1;
   }
 
-  .watch-card img {
-    width: 72px;
-  }
 
-  .bag-card img {
-    width: 82px;
-  }
-
-  .shoes-card img {
-    width: 76px;
-  }
 
   .product-card {
     padding: 24px 16px 20px;
